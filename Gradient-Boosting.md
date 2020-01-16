@@ -1,1 +1,7 @@
-wait for Claudio
+As discussed by Touzani et al (2018), in recent years, ensemble machine learning techniques have been applied to problems in building energy modelling. In general Ensemble models permits to create a more accurate prediction model based on the aggregation of simpler base models also called “weak learners”. (Touzani, Granderson and Fernandes, 2018). In specific, this analysis uses Extreme Gradient Boosting, which according to the creator of the algorithm, Tiangi Chen, it is an implementation of Gradient Boosting concept, its characteristic is that it utilises “a more regularised model formalisation to control over-fitting” (Nishida, 2017). Furthermore, xgboost package permits to automatically adjust the model parameters, and fit the best boosted tree to give the best result. 
+
+REFERENCES
+
+Touzani, S., Granderson, J. and Fernandes, S. (2018). Gradient boosting machine for modeling the energy consumption of commercial buildings. Energy and Buildings, 158, pp.1533-1543.
+
+Nishida, K. (2017). Introduction to Extreme Gradient Boosting in Exploratory. [online] Medium. Available at: https://blog.exploratory.io/introduction-to-extreme-gradient-boosting-in-exploratory-7bbec554ac7 [Accessed 14 Jan. 2020].
